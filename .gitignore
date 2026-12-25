@@ -11,6 +11,7 @@ dist/
 /checkpoints/
 /datasets/
 /outputs/
+/assets/demo.mp4
 *.pth
 *.pt
 *.ckpt

@@ -141,16 +141,6 @@ The script writes per-frame timings to `timings.csv` and aggregate FPS to `summa
 
 For a full-split timing run, pass `--frames-per-sequence 0` and choose another output directory. This changes the workload.
 
-## Tracking and attention demo
-
-The [demo](../assets/demo.mp4) shows frames 11–48 of [DanceTrack](https://github.com/DanceTrack/DanceTrack) validation sequence `dancetrack0035` in slow motion. Both models process the video from frame 1. The two columns use the same crop and frame timing.
-
-- **Tracking.** Yellow and blue boxes show the exported predictions for IDs 7 and 5. The target is the dancer labeled 4 in the dataset. The number and plot above each column show the intersection over union (IoU) between the ID 7 prediction and the target's ground-truth box. The reference target stays fixed throughout the clip.
-- **Attention.** The lower panels follow the same ID 7 query in each model, even after an identity switch. We project its layer 4 image cross-attention weights onto the feature grids using the recorded sampling locations, average over eight heads, and sum the three upsampled maps. We smooth each map with a 21 × 21 Gaussian kernel and normalize each crop independently to [0, 1]. Compare the locations of the peaks across panels. Color intensity is relative to each crop. The dashed box shows the target's ground truth.
-- **Comparison.** The left model uses joint self-attention in place of RDSA. The right model uses SYD-MOTR. This validation ablation uses up to seven observations in both models. The [released DanceTrack configuration](../configs/dancetrack.yaml) uses Pair reuse for up to 14 track observations. The benchmark table reports test-set results with that configuration.
-
-At frame 27, ID 7 follows the neighboring dancer on the left and the original dancer on the right. The corresponding IoUs round to 0.00 and 0.98.
-
 ## Code guide
 
 | Component | Source |

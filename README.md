@@ -10,13 +10,9 @@
 
 ![Overall structure](assets/overview.png)
 
-Follow **ID 7** (yellow) as the dancers cross in DanceTrack-val 0035. After the crossing, the model without RDSA follows a different dancer with ID 7. SYD-MOTR keeps ID 7 on the original dancer.
+As the dancers cross in [DanceTrack](https://github.com/DanceTrack/DanceTrack) sequence 0035, SYD-MOTR keeps **ID 7** (yellow) on the same dancer.
 
-![DanceTrack 0035. Predicted tracks above and ID 7 image cross-attention below, comparing the model without RDSA on the left with SYD-MOTR on the right.](assets/demo.gif)
-
-The top row shows the predicted tracks. The bottom row shows where the ID 7 query attends in decoder layer 4. The dashed box marks the original dancer. Both models use up to seven past observations in this comparison.
-
-[1080p video](assets/demo.mp4) · [Demo details](docs/reproduction.md#tracking-and-attention-demo)
+![Tracking and attention during the crossing. ID 7 switches dancers without RDSA on the left and stays with the original dancer in SYD-MOTR on the right.](assets/demo.gif)
 
 ## 🔥 News
 
