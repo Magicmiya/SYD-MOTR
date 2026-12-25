@@ -1,0 +1,14 @@
+dataset: BFT
+checkpoint: checkpoints/syd_motr_bft.pth
+Inference:
+  eval_resize_scale: 768
+  eval_max_size: 1536
+  tqg_temporal_reuse: pair
+  result_score_thresh: 0.5
+  result_min_area: 100
+  result_only_active: true
+Life_cycle_management:
+  new_born_threshold: 0.75
+  track_thresh: 0.5
+  sudden_death_threshold: 0.3
+  miss_tolerance: 30

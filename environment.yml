@@ -1,0 +1,34 @@
+name: SYD-MOTR
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10.18
+  - pytorch=2.3.1
+  - torchvision=0.18.1
+  - pytorch-cuda=11.8
+  - cuda-toolkit=11.8
+  - cuda-version=11.8
+  - cuda-nvcc=11.8.89
+  - gcc_linux-64=11.4
+  - gxx_linux-64=11.4
+  - ninja
+  - numpy=2.0.1
+  - opencv=4.12.0
+  - py-opencv=4.12.0
+  - libopencv=4.12.0
+
+  - pillow=11.3.0=py310hb1c3d2d_0
+  - jpeg=9e
+  - libjpeg-turbo=2.0.0
+  - harfbuzz=10.2.0
+  - lcms2=2.16
+  - libtiff=4.7.0
+  - libdeflate=1.22
+  - tqdm=4.67.1
+  - pyyaml=6.0.2
+  - scipy=1.15.3
+  - yaml=0.2.5
+  - setuptools=72.1.0
